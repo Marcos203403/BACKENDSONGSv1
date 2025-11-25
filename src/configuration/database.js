@@ -25,3 +25,15 @@ db.schema.hasTable('songs').then(exists => {
         });
     }
 });
+
+db.schema.hasTable('singers').then(exists => {
+    if (!exists) {
+        return db.schema.createTable('singers', table => {
+            table.increments('id').primary();
+            table.string('name');
+            table.string('country');
+            table.date('birthdate');
+            table.string('genre');
+        });
+    }
+});
