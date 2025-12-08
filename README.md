@@ -1,6 +1,6 @@
 # MusicApp – Backend (API REST)
 
-Backend de la aplicación MusicApp. Expone una API REST con CRUD completo de canciones usando Node.js, Express y SQLite.
+Backend de la aplicación Beatify. Expone una API REST con CRUD completo de canciones usando Node.js, Express y SQLite.
 
 ## Tecnologías
 
