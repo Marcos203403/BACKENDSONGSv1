@@ -38,6 +38,7 @@ const postSong = async (req, res) => {
     const fechaPublicacion = req.body.fechaLanzamiento;
     const precio = req.body.precio;
     const disponibleStream = req.body.disponible;
+    const audiencia = req.body.audiencia;
 
     const newSong = await addSong(
       title,
@@ -46,7 +47,8 @@ const postSong = async (req, res) => {
       duration,
       fechaPublicacion,
       precio,
-      disponibleStream
+      disponibleStream,
+      audiencia
     );
 
     console.log('newSong insert result:', newSong);
@@ -79,6 +81,7 @@ const putSong = async (req, res) => {
   const fechaPublicacion = req.body.fechaLanzamiento;
   const precio = req.body.precio;
   const disponibleStream = req.body.disponible;
+  const audiencia = req.body.audiencia;
 
   await modifySong(
     id,
@@ -88,7 +91,8 @@ const putSong = async (req, res) => {
     duration,
     fechaPublicacion,
     precio,
-    disponibleStream
+    disponibleStream,
+    audiencia
   );
 
   res.status(204).end();

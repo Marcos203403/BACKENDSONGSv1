@@ -14,7 +14,7 @@ const findSong = async (id) => {
 };
 
 // Crear una nueva canción
-const addSong = async (title, artist, album, duration, fechaPublicacion, precio, disponibleStream) => {
+const addSong = async (title, artist, album, duration, fechaPublicacion, precio, disponibleStream, ) => {
   return await db('songs').insert({
     title: title,
     artist: artist,
@@ -22,12 +22,13 @@ const addSong = async (title, artist, album, duration, fechaPublicacion, precio,
     duration: duration,
     fechaPublicacion: fechaPublicacion,
     precio: precio,
-    disponibleStream: disponibleStream
+    disponibleStream: disponibleStream,
+    audiencia: audiencia
   });
 };
 
 // Modificar una canción
-const modifySong = async (id, title, artist, album, duration, fechaPublicacion, precio, disponibleStream) => {
+const modifySong = async (id, title, artist, album, duration, fechaPublicacion, precio, disponibleStream, audiencia) => {
   await db('songs')
     .where({ id: id })
     .update({
@@ -37,7 +38,8 @@ const modifySong = async (id, title, artist, album, duration, fechaPublicacion, 
       duration: duration,
       fechaPublicacion: fechaPublicacion,
       precio: precio,
-      disponibleStream: disponibleStream
+      disponibleStream: disponibleStream,
+      audiencia: audiencia
     });
 };
 
