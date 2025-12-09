@@ -22,6 +22,8 @@ db.schema.hasTable('songs').then(exists => {
             table.date('fechaPublicacion');
             table.decimal('precio', 10, 2);
             table.boolean('disponibleStream');
+            table.string('audiencia');
+
         });
     }
 });
@@ -34,6 +36,7 @@ db.schema.hasTable('singers').then(exists => {
             table.string('country');
             table.date('birthdate');
             table.string('genre');
+            table.string('audiencia');
         });
     }
 });

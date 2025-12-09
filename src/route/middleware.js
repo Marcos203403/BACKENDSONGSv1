@@ -15,5 +15,6 @@ router.post('/', [
     body('titulo').notEmpty().withMessage('El título es obligatorio'),
     body('duracion').isNumeric().withMessage('La duración debe ser un número'),
     body('fechaLanzamiento').isDate().withMessage('Formato de fecha inválido'),
+    body('audiencia').isNumeric().withMessage('La audiencia debe ser un número'),
     validarResultados // Si pasa las reglas, ejecuta esto; si no, devuelve error 400
 ], cancionController.crearCancion);
