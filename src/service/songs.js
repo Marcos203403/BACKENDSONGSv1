@@ -14,7 +14,7 @@ const findSong = async (id) => {
 };
 
 // Crear una nueva canción
-const addSong = async (title, artist, album, duration, fechaPublicacion, precio, disponibleStream, ) => {
+const addSong = async (title, artist, album, duration, fechaPublicacion, precio, disponibleStream, audiencia) => {
   return await db('songs').insert({
     title: title,
     artist: artist,

@@ -22,7 +22,7 @@ db.schema.hasTable('songs').then(exists => {
             table.date('fechaPublicacion');
             table.decimal('precio', 10, 2);
             table.boolean('disponibleStream');
-            table.string('audiencia');
+            table.integer('audiencia').defaultTo(0);
 
         });
     }
